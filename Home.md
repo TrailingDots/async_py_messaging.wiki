@@ -18,7 +18,7 @@ performs a loop.</p>
 <p>Lets try an image:</p>
 
 <p><center>Need an image with a URL</center></p>
-
+[Link to ext page](./page2.html)
 
 </body>
 </html>
